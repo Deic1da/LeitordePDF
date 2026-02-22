@@ -1,0 +1,33 @@
+# Android / Gradle
+.gradle/
+build/
+**/build/
+.kotlin/
+.cxx/
+.externalNativeBuild/
+captures/
+
+# Local machine / secrets
+local.properties
+*.jks
+*.keystore
+keystore.properties
+
+# IDE
+*.iml
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# APK/AAB generated artifacts
+*.apk
+*.aab
+*.ap_
+*.dm
+output-metadata.json
+
+# Logs
+*.log
